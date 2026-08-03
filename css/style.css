@@ -1,0 +1,217 @@
+* {
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(10px, 1vw, 100px);
+    line-height: 1.5;
+    background: #ffffff;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+
+}
+
+li{list-style: none;}
+
+img{
+    max-width: 100%;
+}
+
+.navbar{background: #ffffff;
+        padding: 20px;
+}
+
+.navbar .main-menu ul {
+    display: flex;
+
+}
+
+.navbar ul li a{
+    padding: 10px 20px;
+    display:block;
+    font-weight: 600;
+    transition: 0.5s;
+}
+
+ul li a:hover {
+        color: #09aa47;
+        border-color:black;
+    }
+
+.navbar .container{
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.img-container {
+    width: 100%; /* Or any width like 400px */
+    aspect-ratio: 4476/1824;
+    background-image: url('../images/AURAFARMING-2.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.img-container img {
+    object-fit: cover;
+    position: absolute;
+    border-radius: inherit;
+}
+
+.text-in-image {
+    color: white;
+    width: inherit;
+    position: relative;
+    border-radius: inherit;
+    /*Placing the text at the bottom*/
+    display: flex;
+    align-items: center;
+    text-align: center;
+    font-size: clamp(10px, 8vh, 400px);
+    font-weight: 700;
+    justify-content: center;
+    background-color: rgb(0 0 0 / 0.6);
+    color: white;
+    margin: auto;
+    border-width: 5px 0px;
+    border-color: black;
+    border-style: solid;
+    margin: auto;
+    display: inline-block;
+    justify-self: center;
+}
+
+
+
+.container {
+    max-width: 4476px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.about1 {
+    background: #009473;
+}
+
+.about1 .container {
+    background: #009473;
+    color: #ffffff;
+    padding: 15px 15px;
+    min-height: 300px;
+    display: flex;
+    justify-content: space-between;
+    justify-self: center;
+    width: 90%;
+}
+
+    .about1 .container .left-content {
+        padding: 5px;
+        width: 50%;
+        margin: auto;
+    }
+
+    .about1 .container .right-content {
+        padding: 5px;
+        width: 50%;
+        margin: auto;
+    }
+
+.about1 .container .left-content img {
+   border-radius: 30%; 
+   padding: 15px;
+   width: 70%;
+   margin: auto;
+   border-color: white;
+   border-width: 2px;
+   border-style: solid;
+   transition: 5s;
+}
+    .about1 .container .left-content img:hover {
+        border-radius: 50%;
+        padding: 0px;
+        width: 75%;
+        margin: auto;
+        border-color: black;
+        border-width: 4px;
+        border-style: solid;
+    }
+
+    .about1 .container .left-content b {
+        color: white;
+        display: block;
+        font-size: clamp(1rem, 2vw, 5rem);
+    }
+
+    .about1 .container .right-content b {
+        color: white;
+        display: block;
+        font-size: clamp(1rem, 2vw, 5rem);
+    }
+
+
+.about1 .container .left-content i {
+    color: white;
+    padding: 10px;
+    border-color: white;
+    border-width: 2px;
+    border-style: solid;
+    display: block;
+    transition: 0.5s;
+}
+
+    .about1 .container .left-content i:hover {
+        color: #09aa47;
+        border-color: black;
+    }
+
+.about1 .container .left-content .link-container ul {
+    width: 70%; /*Match image*/
+    display: flex;
+    justify-content: center;
+    }
+
+
+    .about1 .container .left-content .link-container .name {
+        width: 70%; /*Match image*/
+        display: flex;
+        justify-content: center;
+    }
+
+
+
+    .about1 .container .left-content li {
+        padding: 10px 10px;
+        display: block;
+        font-weight: 600;
+        transition: 0.5s;
+    }
+
+    .about1 .container .right-content {
+    width: 90%;
+    text-align: justify;
+    
+    }
+    .about1 .container .right-content a {
+        color: white;
+        transition:1.0s;
+    }
+
+    .about1 .container .right-content a:hover {
+        color: black;
+        padding: 1px;
+    }
+
+.copyright {
+    text-align: center;
+    background: #009473;
+    color: white;
+
+}
