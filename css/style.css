@@ -1,3 +1,4 @@
+/*General*/
 * {
     box-sizing: border-box;
     margin:0;
@@ -5,11 +6,12 @@
 }
 
 body {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', sans-serif; 
     font-size: clamp(10px, 1vw, 100px);
     line-height: 1.5;
     background: #ffffff;
 }
+
 
 a{
     text-decoration: none;
@@ -39,6 +41,7 @@ img{
     transition: 0.5s;
 }
 
+
 ul li a:hover {
         color: #09aa47;
         border-color:black;
@@ -50,8 +53,21 @@ ul li a:hover {
     justify-content: space-between;
 }
 
+.container {
+    max-width: 4476px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.copyright {
+    text-align: center;
+    background: #009473;
+    color: white;
+}
+
+/*Index.html*/
 .img-container {
-    width: 100%; /* Or any width like 400px */
+    width: 100%; 
     aspect-ratio: 4476/1824;
     background-image: url('../images/AURAFARMING-2.jpg');
     background-size: cover;
@@ -59,6 +75,7 @@ ul li a:hover {
     display: flex;
     align-items: center;
 }
+
 
 .img-container img {
     object-fit: cover;
@@ -89,14 +106,6 @@ ul li a:hover {
     justify-self: center;
 }
 
-
-
-.container {
-    max-width: 4476px;
-    margin: 0 auto;
-    padding: 0 15px;
-}
-
 .about1 {
     background: #009473;
 }
@@ -112,17 +121,17 @@ ul li a:hover {
     width: 90%;
 }
 
-    .about1 .container .left-content {
-        padding: 5px;
-        width: 50%;
-        margin: auto;
-    }
+.about1 .container .left-content {
+    padding: 5px;
+    width: 50%;
+    margin: auto;
+}
 
-    .about1 .container .right-content {
-        padding: 5px;
-        width: 50%;
-        margin: auto;
-    }
+.about1 .container .right-content {
+   padding: 5px; 
+   width: 50%;
+   margin: auto;
+}
 
 .about1 .container .left-content img {
    border-radius: 30%; 
@@ -134,27 +143,27 @@ ul li a:hover {
    border-style: solid;
    transition: 5s;
 }
-    .about1 .container .left-content img:hover {
-        border-radius: 50%;
-        padding: 0px;
-        width: 75%;
-        margin: auto;
-        border-color: black;
-        border-width: 4px;
-        border-style: solid;
-    }
+.about1 .container .left-content img:hover {
+    border-radius: 50%;
+    padding: 0px;
+    width: 75%;
+    margin: auto;
+    border-color: black;
+    border-width: 4px;
+    border-style: solid;
+}
 
-    .about1 .container .left-content b {
-        color: white;
-        display: block;
-        font-size: clamp(1rem, 2vw, 5rem);
-    }
+.about1 .container .left-content b {
+    color: white;
+    display: block;
+    font-size: clamp(1rem, 2vw, 5rem);
+}
 
-    .about1 .container .right-content b {
-        color: white;
-        display: block;
-        font-size: clamp(1rem, 2vw, 5rem);
-    }
+.about1 .container .right-content b {
+    color: white;
+    display: block;
+    font-size: clamp(1rem, 2vw, 5rem);
+}
 
 
 .about1 .container .left-content i {
@@ -167,51 +176,229 @@ ul li a:hover {
     transition: 0.5s;
 }
 
-    .about1 .container .left-content i:hover {
-        color: #09aa47;
-        border-color: black;
-    }
+.about1 .container .left-content i:hover {
+    color: #09aa47;
+    border-color: black;
+}
 
 .about1 .container .left-content .link-container ul {
     width: 70%; /*Match image*/
     display: flex;
     justify-content: center;
+}
+
+.about1 .container .left-content .link-container .name {
+    width: 70%; /*Match image*/
+    display: flex;
+    justify-content: center;
+}
+
+.about1 .container .left-content li {
+    padding: 10px 10px;
+    display: block;
+    font-weight: 600;
+    transition: 0.5s;
     }
 
-
-    .about1 .container .left-content .link-container .name {
-        width: 70%; /*Match image*/
-        display: flex;
-        justify-content: center;
-    }
-
-
-
-    .about1 .container .left-content li {
-        padding: 10px 10px;
-        display: block;
-        font-weight: 600;
-        transition: 0.5s;
-    }
-
-    .about1 .container .right-content {
+.about1 .container .right-content {
     width: 90%;
     text-align: justify;
-    
-    }
-    .about1 .container .right-content a {
-        color: white;
-        transition:1.0s;
-    }
+}
 
-    .about1 .container .right-content a:hover {
-        color: black;
-        padding: 1px;
-    }
-
-.copyright {
-    text-align: center;
-    background: #009473;
+.about1 .container .right-content a {
     color: white;
+    transition:1.0s;
+}
 
+.about1 .container .right-content a:hover {
+    color: black;
+    padding: 1px;
+}
+
+
+
+/* CV.html */
+
+.container .cv-body .cv-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+
+.container .cv-body .cv-header .name {
+    justify-self: left;
+}
+
+.container .cv-body .cv-header .buttons {
+    justify-self: right;
+}
+
+.container .cv-body {
+    font-family: 'Times New Roman', serif;
+    font-size: clamp(10px, 1.5vw, 100px);
+    line-height: 1.5;
+    background: #ffffff;
+    color: black;
+    margin: 2px,5px;
+}
+
+.container .cv-body b {
+    font-size: clamp(10px, 2vw, 100px);
+    }
+
+
+.container .cv-body .cv-name {
+    font-size: clamp(10px, 4vw, 100px);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.container .cv-body .cv-contact {
+   font-size: clamp(10px, 2vw, 100px);
+   justify-content: center;
+   align-items: center;
+   display: flex;
+}
+
+.cv-body .buttons ul {
+    padding: 0px 0px;
+    display: flex;
+    flex-direction:column;
+    justify-content: inherit;
+    text-align:right;
+}
+
+.cv-body .right-content ul {
+    text-align: right;
+}
+
+.cv-body .left-content ul{
+    text-align:left;
+}
+
+
+.cv-body .cv-header ul{
+    padding: 0px 0px;
+    display: flex;
+    flex-direction: row;
+    transition: 0.5s;
+}
+
+.cv-body button:hover {
+    color: #09aa47;
+    border-color: #09aa47;
+}
+
+.cv-body button {
+    height: 2vw;
+    width: 2vw;
+    font-size: clamp(10px, 2.5vw, 100px);
+    border: 2px solid black;
+    padding: 0px;
+    line-height: 0px;
+    border-radius: 0px;
+    text-align: center;
+    color: black;
+    text-shadow: 0px;
+    background-color: white;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.cv-body .container {
+    display: flex-inline;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.cv-body .container .left-content {
+    justify-self: left;
+    text-align: left;
+    width: 50%;
+
+}
+
+.cv-body .container .right-content {
+    justify-self: right;
+    text-align: right;
+    width: 50%;
+}
+
+.cv-body .edu-level-1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.cv-body .edu-level-2 {
+    display: none;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.cv-body .edu-level-3 {
+    text-align: justify;
+    font-size: clamp(10px, 1.5vw, 100px);
+    display:none;
+    justify-self: center;
+    justify-items: start;
+}
+
+.cv-body .edu-level-4 {
+    text-align: justify;
+    font-size: clamp(10px, 1.5vw, 100px);
+    display: none;
+    justify-self: center;
+    justify-items: start;
+}
+
+
+.cv-body .edu-level-3 b {
+    font-size: clamp(10px, 1.5vw, 100px);
+}
+
+
+.cv-body .edu-level-3 ul {
+    display: inline;
+    text-align: justify;
+}
+
+
+.cv-body tabl {
+    width: 100%;
+    padding: 5px;
+}
+
+.cv-body table th{
+    padding: 5px;
+
+}
+.cv-body table td {
+    padding: 5px;
+}
+
+.cv-body .res-level-1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.cv-body .res-level-2 {
+    display: inline;
+    justify-content: space-between;
+    text-align: justify;
+}
+
+.cv-body .res-level-2 ul {
+    display: inline;
+    justify-items: left;
+    padding: 4px;
+}
+
+.cv-body .res-level-2 li{
+    list-style: disc;
+    justify-self: left;
+    list-style-position: inside;
+    
 }

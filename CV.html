@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Miguel Arbeláez</title>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+
+        <div class="container">
+            <div class="home">
+                <a href="index.html">
+                    Miguel Arbeláez
+
+                </a>
+            </div>
+            <div class="main-menu">
+                <ul>
+                    <li>
+                        <a href="index.html"> Home </a>
+                    </li>
+                    <li>
+                        <a href="CV.html"> CV</a>
+                    </li>
+                    <li>
+                        <a href="#"> Olympiads </a>
+                    </li>
+                    <li>
+                        <a href="#"> Research </a>
+                    </li>
+                    <li>
+                        <a href="#"> Others</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="cv-body">
+            <div class="cv-name">
+                Miguel Arbeláez <br />
+            </div>
+            <div class="cv-contact">
+                <b>Bogotá, Colombia • marbelaezl@unal.edu.co</b>
+
+            </div>
+            <hr>
+            This is (intended to be) a progressively expanding CV. Click the buttons to increase the level of detail on each section <br />
+            <div class="cv-header">
+                <div class="name" , id="education_level">  <b>EDUCATION ( 1 / 4 )</b> <br /> </div>
+                <div class="buttons">
+                    <ul>
+                        <li> <b><button id="education_plus">+</button> </b></li>
+                        <li> <b><button id="education_minus">-</button> </b></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="edu-level-1">
+                <div class="left-content">
+                    <ul>
+                        <li> <b>National University of Colombia</b></li>
+                        <li> <i>Bachelor of Science, Physics</i>  </li>
+                    </ul>
+                </div>
+                <div class="right-content">
+                    <ul>
+                        <li> 2022-2026</li>
+                        <li></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="edu-level-2" , hidden>
+                <div class="left-content">
+                    <ul>
+                        <li>Graduation with Honors (projected, top 1% of physics students)</li>
+                        <li>Thesis: Computational characterization of the Enzyme Fumarate Hydratase Class I from the Parasite <i>Schistosoma mansoni</i></li>
+                    </ul>
+
+                </div>
+
+                <div class="right-content">
+                    <ul>
+                        <li> GPA: 4.7/5.0</li>
+                        <li>Grade: 5.0/5.0</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="edu-level-3">
+                <b>Cool courses: <br /></b>
+                <ul>
+                    <li><b>Advanced Quantum Mechanics (2025-2)</b>: Introduction to nonlinear optics, second quantization for many-body systems and particle physics, symmetry and antisymmetry in quantum mechanics (Noether's theorem, Slater determinant), propagators and Feynmann's path integral. <a href="resources/GRA.pdf"><u>Final project (PDF, spanish): Grainger-Roger-Aspect experiment </u></a> </li>
+                    <li><b>Advanced Statistical Mechanics (2025-2)</b>: Spin-statistics theorem and its applications, stochastic processes: Langevin forces, Fokker-Planck equation, Markov processes. Stochastic simulations. </li>
+                    <li><b>Organic Chemistry I (2025-2) / Molecular Biology of the Cell (2024-2)</b>: Standard coursework, but unusual for a physicist.</li>
+                    <li><b>Fourier Optics (2025-1)</b>: Huygens-Fresnel principle, EM field propagator, Fresnel and Fraunhofer diffraction, optical systems (Fourier transform property of lenses, aberrations, Talbot effect and the x-ray microscope), holography. </li>
+                    <li><b>Fundamentals of electron microscopy (2024-1)</b>: Theoretical and practical course in obtaining and interpreting electron microscopy images and related spectroscopic techniques (EDX, Auger) + sample preparation techniques (Ion beam milling, coating, ultramicrotomy).</li>
+                    <li><b>Introduction to high-performance computing (2023-1)</b>: Vectorization, parallelization of vector and matrix operations, parallelization with and without shared memory, introduction to massive parallelism and GPU programming, optimizations specific to molecular dynamics simulations.</li>
+                </ul>
+            </div>
+            <div class="edu-level-4">
+
+                <b>Full transcript, organized by year: <br /></b>
+                <table>
+
+                    <tr>
+                        <th>Name</th>
+                        <th>Credits</th>
+                        <th>Grade (/5.0)</th>
+                        <th>Name</th>
+                        <th>Credits</th>
+                        <th>Grade (/5.0)</th>
+                    </tr>
+                    <tr>
+                        <th colspan="3">2022-2</th>
+                        <th colspan="3">2023-1</th>
+                    </tr>
+                    <tr>
+                        <td>Fundamentals of theoretical physics</td>
+                        <td>3</td>
+                        <td>4.9</td>
+                        <td>Newtonian mechanics (Classical mechanics I)</td>
+                        <td>4</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <td>Differential calculus</td>
+                        <td>4</td>
+                        <td>5</td>
+                        <td>Vector calculus</td>
+                        <td>4</td>
+                        <td>4.6</td>
+                    </tr>
+                    <tr>
+                        <td>Linear Algebra</td>
+                        <td>4</td>
+                        <td>4.8</td>
+                        <td>Integral calculus</td>
+                        <td>4</td>
+                        <td>4.7</td>
+                    </tr>
+                    <tr>
+                        <td>Maths and science workshop</td>
+                        <td>3</td>
+                        <td>4.6</td>
+                        <td>General chemistry</td>
+                        <td>3</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <td>Fundamentals of experimental physics</td>
+                        <td>3</td>
+                        <td>4.6</td>
+                        <td>Measurements in mechanics (lab)</td>
+                        <td>3</td>
+                        <td>4.4</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td>Introduction to high-performance computing</td>
+                        <td>3</td>
+                        <td>4.8</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td>Probability and statistics</td>
+                        <td>3</td>
+                        <td>4.8</td>
+                    </tr>
+                    <tr>
+                        <th colspan="3">2023-2</th>
+                        <th colspan="3">2024-1</th>
+                    </tr>
+                    <tr>
+                        <td>Programming and numerical methods</td>
+                        <td>3</td>
+                        <td>4.8</td>
+                        <td>Thermodynamics –lab module</td>
+                        <td>2</td>
+                        <td>4.5</td>
+                    </tr>
+                    <tr>
+                        <td>Electricity and magnetism</td>
+                        <td>3</td>
+                        <td>4.7</td>
+                        <td>Relativity</td>
+                        <td>3</td>
+                        <td>4.7</td>
+                    </tr>
+                    <tr>
+                        <td>Analytical mechanics I (classical mechanics II)</td>
+                        <td>3</td>
+                        <td>4.4</td>
+                        <td>Experiments in modern physics (lab)</td>
+                        <td>3</td>
+                        <td>4.7</td>
+                    </tr>
+                    <tr>
+                        <td>Measurements in electromagnetism (lab)</td>
+                        <td>3</td>
+                        <td>5</td>
+                        <td>Thermodynamics – theory module</td>
+                        <td>2</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <td>Oscillations and waves</td>
+                        <td>3</td>
+                        <td>4.7</td>
+                        <td>Fundamentals of optics</td>
+                        <td>3</td>
+                        <td>4.6</td>
+                    </tr>
+                    <tr>
+                        <td>Ordinary differential equations</td>
+                        <td>4</td>
+                        <td>5</td>
+                        <td>Mathematical methods for physicists I </td>
+                        <td>3</td>
+                        <td>4.7</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td>Fundamentals of electron microscopy</td>
+                        <td>3</td>
+                        <td>4.7</td>
+                    </tr>
+                    <tr>
+                        <th colspan="3">2024-2</th>
+                        <th colspan="3">2025-1</th>
+                    </tr>
+                    <tr>
+                        <td>Fourier optics</td>
+                        <td>4</td>
+                        <td>5</td>
+                        <td>Electrodynamics I</td>
+                        <td>3</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <td>Digital electronics</td>
+                        <td>3</td>
+                        <td>4.3</td>
+                        <td>Topics in contemporary physics</td>
+                        <td>1</td>
+                        <td>4.8</td>
+                    </tr>
+                    <tr>
+                        <td>Computational physics</td>
+                        <td>3</td>
+                        <td>5</td>
+                        <td>Quantum mechanics II</td>
+                        <td>3</td>
+                        <td>4.5</td>
+                    </tr>
+                    <tr>
+                        <td>Mathematical methods for physicists II</td>
+                        <td>3</td>
+                        <td>4.3</td>
+                        <td>Statistical mechanics</td>
+                        <td>3</td>
+                        <td>4.4</td>
+                    </tr>
+                    <tr>
+                        <td>Molecular biology of the cell</td>
+                        <td>4</td>
+                        <td>4.5</td>
+                        <td>Analytical mechanics II (classical mechanics III)</td>
+                        <td>3</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <td>Quantum mechanics I</td>
+                        <td>4</td>
+                        <td>5</td>
+                        <td>General chemistry lab</td>
+                        <td>3</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <td>Introduction to medical physics</td>
+                        <td>4</td>
+                        <td>4.7</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <th colspan="3">2025-2</th>
+                        <th colspan="3">2026-1</th>
+                    </tr>
+                    <tr>
+                        <td>Advanced quantum mechanics</td>
+                        <td>4</td>
+                        <td>4.9</td>
+                        <td>Electrodynamics II</td>
+                        <td>3</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>Advanced statistical mechanics</td>
+                        <td>4</td>
+                        <td>4.8</td>
+                        <td>Measurements in optics and acoustics (lab)</td>
+                        <td>3</td>
+                        <td>4.6</td>
+                    </tr>
+                    <tr>
+                        <td>(Materials’) characterization techniques B</td>
+                        <td>3</td>
+                        <td>5</td>
+                        <td>Thesis</td>
+                        <td>8</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <td>Introduction to solid state physics</td>
+                        <td>3</td>
+                        <td>4.8</td>
+                        <td>Musical Bogotá (classical music appreciation)</td>
+                        <td>3</td>
+                        <td>4.8</td>
+                    </tr>
+                    <tr>
+                        <td>Organic chemistry I</td>
+                        <td>3</td>
+                        <td>4.1</td>
+                        <td>Introduction to theoretical research </td>
+                        <td>3</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>Introduction to subatomic physics</td>
+                        <td>3</td>
+                        <td>4</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </table>
+
+            </div>
+            <hr />
+            <div class="cv-header">
+                <div class="name" , id="reseacrh_level">  <b>RESEARCH EXPERIENCE  ( 1 / 4 )</b> <br /> </div>
+                <div class="buttons">
+                    <ul>
+                        <li> <b><button id="research_plus">+</button> </b></li>
+                        <li> <b><button id="research_minus">-</button> </b></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="res-level-1">
+                <div class="left-content">
+                    <ul>
+                        <li> <b><a href="https://craft-therapeutics.org/">CRAFT Therapeutics</a></b></li>
+                        <li><i>Team Member - Protein Crystallography Lab</i></li>
+                    </ul>
+
+                </div>
+                <div class="right-content">
+                    <ul>
+                        <li> (São Paulo, Brazil)</li>
+                        <li>August 2024 - December 2026</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="res-level-2">
+                Advisor: Dr. Maria Cristina Nonato
+                <ul>
+                    <li>Analyzed protein-ligand interactions from experimental and simulated structural data to identify and optimize drug target inhibitors with antiviral and antiparasitic properties: </li>
+                    <li>Structurally solved ligand- and inhibitor-bound Human Dihydroorotate Dehydrogenase crystals by x-ray diffraction at resolutions in the 3.0 – 1.5 Å range via molecular replacement in CCP4.</li>
+                    <li>Performed multiple sequence/structure alignment, solvent mapping, docking, and molecular dynamics simulations to identify conserved druggable sites in class I Fumarate Hydratases as possible antischistosomal agents.</li>
+                    <li>Collected and processed x-ray diffraction data at SOLEIL Proxima 2A beamline using mxcube, XDS and autoPROC.</li>
+                </ul>
+            </div>
+
+
+
+        </div>
+
+
+
+
+          </div>
+    <div class="copyright">
+        Miguel Arbeláez, 2026. Last updated: 03/10/2026
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
